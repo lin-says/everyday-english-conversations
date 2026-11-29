@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Everyday English Conversations"
+abstract: "1,482 short everyday English conversations (11,849 lines) translated into Simplified Chinese, Traditional Chinese, Spanish, Portuguese, Vietnamese, Japanese and Indonesian, at three levels, with 5,928 explained key phrases."
+authors:
+  - name: "Lin Says"
+    website: "https://linsays.com"
+version: "1.0.0"
+date-released: "2026-11-29"
+license: CC-BY-4.0
+url: "https://linsays.com"
+repository-code: "https://github.com/lin-says/everyday-english-conversations"
+keywords: [english, esl, conversations, dialogue, parallel-corpus, language-learning, anki, cefr]

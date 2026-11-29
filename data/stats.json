@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "scenes": 1482,
+  "lines": 11849,
+  "key_phrases": 5928,
+  "by_level": {
+    "beginner": 490,
+    "intermediate": 502,
+    "advanced": 490
+  },
+  "by_topic": {
+    "daily": 418,
+    "travel": 324,
+    "food": 222,
+    "work": 240,
+    "social": 215,
+    "china": 63
+  },
+  "exam_stories": {
+    "cet4": 86,
+    "cet6": 44,
+    "kaoyan": 8
+  },
+  "exam_words": 5791
+}
