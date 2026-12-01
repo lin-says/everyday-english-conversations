@@ -1,8 +1,7 @@
 {
  "updated": "2026-12-01",
- "attempts": 9746,
- "learners": 1147,
- "learners_by_language": 715,
+ "countries": 82,
+ "method": "Share of learners with each native language who mispronounced each English sound at least once while reading English aloud on Lin Says, among those who said a word with that sound. Speech recognition, compared word by word with the target sentence.",
  "min": {
   "learners": 10,
   "missed": 3,
@@ -10,41 +9,30 @@
  },
  "langs": {
   "ja": {
-   "learners": 22,
-   "attempts": 333,
+   "early": true,
    "groups": [
     {
      "g": "th",
      "pct": 28,
-     "n": 5,
-     "of": 18,
      "ex": []
     },
     {
      "g": "fs",
      "pct": 21,
-     "n": 3,
-     "of": 14,
      "ex": []
     },
     {
      "g": "lr",
      "pct": 15,
-     "n": 3,
-     "of": 20,
      "ex": []
     }
    ]
   },
   "zh": {
-   "learners": 313,
-   "attempts": 2052,
    "groups": [
     {
      "g": "th",
-     "pct": 9,
-     "n": 25,
-     "of": 294,
+     "pct": 8,
      "ex": [
       [
        "think",
@@ -67,36 +55,26 @@
     {
      "g": "fs",
      "pct": 5,
-     "n": 5,
-     "of": 99,
      "ex": []
     },
     {
      "g": "final",
      "pct": 2,
-     "n": 6,
-     "of": 308,
      "ex": []
     },
     {
      "g": "ae",
      "pct": 2,
-     "n": 5,
-     "of": 311,
      "ex": []
     },
     {
      "g": "lr",
      "pct": 2,
-     "n": 5,
-     "of": 313,
      "ex": []
     },
     {
      "g": "aee",
      "pct": 1,
-     "n": 4,
-     "of": 311,
      "ex": [
       [
        "table",
@@ -107,21 +85,15 @@
     {
      "g": "voice",
      "pct": 1,
-     "n": 3,
-     "of": 304,
      "ex": []
     }
    ]
   },
   "es": {
-   "learners": 84,
-   "attempts": 1300,
    "groups": [
     {
      "g": "th",
      "pct": 36,
-     "n": 24,
-     "of": 67,
      "ex": [
       [
        "three",
@@ -144,22 +116,16 @@
     {
      "g": "fs",
      "pct": 18,
-     "n": 10,
-     "of": 57,
      "ex": []
     },
     {
      "g": "final",
      "pct": 15,
-     "n": 12,
-     "of": 81,
      "ex": []
     },
     {
      "g": "vowel",
      "pct": 12,
-     "n": 10,
-     "of": 84,
      "ex": [
       [
        "live",
@@ -170,42 +136,30 @@
     {
      "g": "vb",
      "pct": 9,
-     "n": 4,
-     "of": 47,
      "ex": []
     },
     {
      "g": "ae",
      "pct": 6,
-     "n": 5,
-     "of": 82,
      "ex": []
     },
     {
      "g": "voice",
      "pct": 4,
-     "n": 3,
-     "of": 75,
      "ex": []
     },
     {
      "g": "ie",
      "pct": 4,
-     "n": 3,
-     "of": 81,
      "ex": []
     }
    ]
   },
   "ar": {
-   "learners": 102,
-   "attempts": 1080,
    "groups": [
     {
      "g": "th",
      "pct": 26,
-     "n": 21,
-     "of": 81,
      "ex": [
       [
        "three",
@@ -224,8 +178,6 @@
     {
      "g": "fs",
      "pct": 22,
-     "n": 15,
-     "of": 68,
      "ex": [
       [
        "passengers",
@@ -236,15 +188,11 @@
     {
      "g": "vowel",
      "pct": 9,
-     "n": 9,
-     "of": 100,
      "ex": []
     },
     {
      "g": "ie",
      "pct": 8,
-     "n": 8,
-     "of": 99,
      "ex": [
       [
        "bill",
@@ -255,56 +203,40 @@
     {
      "g": "final",
      "pct": 5,
-     "n": 5,
-     "of": 99,
      "ex": []
     },
     {
      "g": "vf",
      "pct": 5,
-     "n": 3,
-     "of": 65,
      "ex": []
     },
     {
      "g": "aee",
      "pct": 4,
-     "n": 4,
-     "of": 100,
      "ex": []
     },
     {
      "g": "voice",
      "pct": 4,
-     "n": 4,
-     "of": 92,
      "ex": []
     },
     {
      "g": "pb",
      "pct": 3,
-     "n": 3,
-     "of": 95,
      "ex": []
     },
     {
      "g": "lr",
      "pct": 3,
-     "n": 3,
-     "of": 102,
      "ex": []
     }
    ]
   },
   "vi": {
-   "learners": 63,
-   "attempts": 731,
    "groups": [
     {
      "g": "fs",
      "pct": 29,
-     "n": 12,
-     "of": 42,
      "ex": [
       [
        "likes",
@@ -315,8 +247,6 @@
     {
      "g": "th",
      "pct": 27,
-     "n": 14,
-     "of": 51,
      "ex": [
       [
        "think",
@@ -327,35 +257,26 @@
     {
      "g": "final",
      "pct": 8,
-     "n": 5,
-     "of": 62,
      "ex": []
     },
     {
      "g": "aee",
      "pct": 8,
-     "n": 5,
-     "of": 61,
      "ex": []
     },
     {
      "g": "vowel",
      "pct": 6,
-     "n": 4,
-     "of": 63,
      "ex": []
     }
    ]
   },
   "id": {
-   "learners": 16,
-   "attempts": 92,
+   "early": true,
    "groups": [
     {
      "g": "th",
      "pct": 38,
-     "n": 5,
-     "of": 13,
      "ex": [
       [
        "three",
@@ -370,14 +291,10 @@
    ]
   },
   "ru": {
-   "learners": 30,
-   "attempts": 250,
    "groups": [
     {
      "g": "th",
      "pct": 27,
-     "n": 7,
-     "of": 26,
      "ex": [
       [
        "think",
@@ -388,28 +305,21 @@
     {
      "g": "fs",
      "pct": 19,
-     "n": 3,
-     "of": 16,
      "ex": []
     },
     {
      "g": "final",
      "pct": 10,
-     "n": 3,
-     "of": 30,
      "ex": []
     }
    ]
   },
   "pt": {
-   "learners": 27,
-   "attempts": 200,
+   "early": true,
    "groups": [
     {
      "g": "th",
      "pct": 16,
-     "n": 3,
-     "of": 19,
      "ex": [
       [
        "three",
@@ -420,28 +330,20 @@
     {
      "g": "vowel",
      "pct": 11,
-     "n": 3,
-     "of": 27,
      "ex": []
     }
    ]
   },
   "fr": {
-   "learners": 39,
-   "attempts": 323,
    "groups": [
     {
      "g": "fs",
      "pct": 32,
-     "n": 10,
-     "of": 31,
      "ex": []
     },
     {
      "g": "th",
      "pct": 29,
-     "n": 10,
-     "of": 35,
      "ex": [
       [
        "think",
@@ -460,21 +362,16 @@
     {
      "g": "vowel",
      "pct": 10,
-     "n": 4,
-     "of": 39,
      "ex": []
     }
    ]
   },
   "de": {
-   "learners": 19,
-   "attempts": 283,
+   "early": true,
    "groups": [
     {
      "g": "th",
      "pct": 22,
-     "n": 4,
-     "of": 18,
      "ex": [
       [
        "three",

@@ -80,22 +80,22 @@ print(travel_beginner[["en", "es"]].head())
 
 ## Pronunciation mistakes by native language
 
-`data/pronunciation_by_native_language.json`: which English sounds learners actually miss, by native language, from 9.7K+ sentences read aloud by 1.1K+ learners on Lin Says (updated 2026-12-01). For each native language and sound, `pct` is the share of learners who missed that sound at least once among those who said a word with it (`n` of `of`), with example swaps heard by speech recognition (`ex`, e.g. `["three", "tree"]`).
+`data/pronunciation_by_native_language.json`: which English sounds learners actually miss, by native language, measured on learners from 82 countries reading English aloud on Lin Says (updated 2026-12-01). For each native language and sound, `pct` is the share of learners who missed that sound at least once among those who said a word with it, with example swaps heard by speech recognition (`ex`, e.g. `["three", "tree"]`). `early: true` marks languages with few learners so far.
 
-| Native language | Learners | Missed most |
-|---|---|---|
-| Chinese | 313 | th 9% · final s 5% · final consonants 2% |
-| Arabic | 102 | th 26% · final s 22% · long / short vowels 9% |
-| Spanish | 84 | th 36% · final s 18% · final consonants 15% |
-| Vietnamese | 63 | final s 29% · th 27% · final consonants 8% |
-| French | 39 | final s 32% · th 29% · long / short vowels 10% |
-| Russian | 30 | th 27% · final s 19% · final consonants 10% |
-| Portuguese | 27 | th 16% · long / short vowels 11% |
-| Japanese | 22 | th 28% · final s 21% · l / r 15% |
-| German | 19 | th 22% |
-| Indonesian | 16 | th 38% |
+| Native language | Missed most |
+|---|---|
+| Arabic | th 26% · final s 22% · long / short vowels 9% |
+| Spanish | th 36% · final s 18% · final consonants 15% |
+| French | final s 32% · th 29% · long / short vowels 10% |
+| Russian | th 27% · final s 19% · final consonants 10% |
+| Vietnamese | final s 29% · th 27% · final consonants 8% |
+| Chinese | th 8% · final s 5% · final consonants 2% |
+| German (early signal) | th 22% |
+| Indonesian (early signal) | th 38% |
+| Japanese (early signal) | th 28% · final s 21% · l / r 15% |
+| Portuguese (early signal) | th 16% · long / short vowels 11% |
 
-A language is listed from 10 learners, a sound from 3 learners who missed it, an example once 3 different people made it. Speech recognition hears some mix-ups (p / b, vowel quality) less often than people make them, so treat the numbers as a floor; languages with fewer than 30 learners are early signals. Recordings are never stored and no learner-level data is included. Method and charts: [linsays.com/research/pronunciation-mistakes-by-native-language](https://linsays.com/research/pronunciation-mistakes-by-native-language?utm_source=github&utm_medium=dataset). Updated monthly.
+A language is listed from 10 learners, a sound from 3 learners who missed it, an example once 3 different people made it. Speech recognition hears some mix-ups (p / b, vowel quality) less often than people make them, so treat the numbers as a floor. Recordings are never stored and no learner-level data is included. Method and charts: [linsays.com/research/pronunciation-mistakes-by-native-language](https://linsays.com/research/pronunciation-mistakes-by-native-language?utm_source=github&utm_medium=dataset). Updated monthly.
 
 ## How it was made
 

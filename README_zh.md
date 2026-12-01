@@ -57,22 +57,22 @@ exam-stories/words.csv   四六级、考研词表
 
 ## 不同母语的英语发音错误
 
-`data/pronunciation_by_native_language.json`：1,100+ 位学习者在 Lin学姐 开口读了 9,700+ 句英语（2026-12-01 更新），按母语统计他们真正读错的音。`pct` = 这种母语里至少读错过一次这个音的人 ÷ 读过含这个音的词的人（`n` / `of`），`ex` 是语音识别听到的例子（如 `["three", "tree"]`）。
+`data/pronunciation_by_native_language.json`：来自 82 个国家的学习者在 Lin学姐 开口读英语时真正读错的音，按母语统计（2026-12-01 更新）。`pct` = 这种母语里至少读错过一次这个音的人 ÷ 读过含这个音的词的人，`ex` 是语音识别听到的例子（如 `["three", "tree"]`），`early: true` 表示这种语言目前学习者还少。
 
-| 母语 | 人数 | 最常读错 |
-|---|---|---|
-| 中文 | 313 | th 9% · 词尾 s 5% · 词尾辅音 2% |
-| 阿拉伯语 | 102 | th 26% · 词尾 s 22% · 长短元音 9% |
-| 西班牙语 | 84 | th 36% · 词尾 s 18% · 词尾辅音 15% |
-| 越南语 | 63 | 词尾 s 29% · th 27% · 词尾辅音 8% |
-| 法语 | 39 | 词尾 s 32% · th 29% · 长短元音 10% |
-| 俄语 | 30 | th 27% · 词尾 s 19% · 词尾辅音 10% |
-| 葡萄牙语 | 27 | th 16% · 长短元音 11% |
-| 日语 | 22 | th 28% · 词尾 s 21% · l / r 15% |
-| 德语 | 19 | th 22% |
-| 印尼语 | 16 | th 38% |
+| 母语 | 最常读错 |
+|---|---|
+| 阿拉伯语 | th 26% · 词尾 s 22% · 长短元音 9% |
+| 西班牙语 | th 36% · 词尾 s 18% · 词尾辅音 15% |
+| 法语 | 词尾 s 32% · th 29% · 长短元音 10% |
+| 俄语 | th 27% · 词尾 s 19% · 词尾辅音 10% |
+| 越南语 | 词尾 s 29% · th 27% · 词尾辅音 8% |
+| 中文 | th 8% · 词尾 s 5% · 词尾辅音 2% |
+| 德语（初步） | th 22% |
+| 印尼语（初步） | th 38% |
+| 日语（初步） | th 28% · 词尾 s 21% · l / r 15% |
+| 葡萄牙语（初步） | th 16% · 长短元音 11% |
 
-一种母语至少 10 人才列出，一个音至少 3 人读错才列出，例子至少 3 个不同的人读错过。语音识别对 p / b、元音音质这类混淆听出来的比实际少，数字是下限；不到 30 人的语言只当方向看。不保存录音，不含任何个人层面的数据。方法和图表：[linsays.com/zh/research/pronunciation-mistakes-by-native-language](https://linsays.com/zh/research/pronunciation-mistakes-by-native-language?utm_source=github&utm_medium=dataset)。每月更新。
+一种母语至少 10 人才列出，一个音至少 3 人读错才列出，例子至少 3 个不同的人读错过。语音识别对 p / b、元音音质这类混淆听出来的比实际少，数字是下限。不保存录音，不含任何个人层面的数据。方法和图表：[linsays.com/zh/research/pronunciation-mistakes-by-native-language](https://linsays.com/zh/research/pronunciation-mistakes-by-native-language?utm_source=github&utm_medium=dataset)。每月更新。
 
 ## 内容怎么来的
 
