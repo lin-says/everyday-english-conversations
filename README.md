@@ -80,7 +80,7 @@ print(travel_beginner[["en", "es"]].head())
 
 ## Pronunciation mistakes by native language
 
-`data/pronunciation_by_native_language.json`: which English sounds learners actually miss, by native language, from 9,746 sentences read aloud by 1,147 learners on Lin Says (updated 2026-12-01). For each native language and sound, `pct` is the share of learners who missed that sound at least once among those who said a word with it (`n` of `of`), with example swaps heard by speech recognition (`ex`, e.g. `["three", "tree"]`).
+`data/pronunciation_by_native_language.json`: which English sounds learners actually miss, by native language, from 9.7K+ sentences read aloud by 1.1K+ learners on Lin Says (updated 2026-12-01). For each native language and sound, `pct` is the share of learners who missed that sound at least once among those who said a word with it (`n` of `of`), with example swaps heard by speech recognition (`ex`, e.g. `["three", "tree"]`).
 
 | Native language | Learners | Missed most |
 |---|---|---|
