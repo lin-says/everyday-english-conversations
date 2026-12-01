@@ -55,6 +55,25 @@ exam-stories/words.csv   四六级、考研词表
 - **Quizlet / Excel**：打开 `data/key_phrases.csv`，把 `en` 和 `meaning_zh` 两列粘进 Quizlet 的导入框
 - **开口说**：读懂不等于会说。每段对话在 [linsays.com](https://linsays.com/zh/?utm_source=github&utm_medium=dataset) 都有对应页面（`url` 字段），可以看动画、逐句跟读、看哪些词要改，免费，浏览器里就能用
 
+## 不同母语的英语发音错误
+
+`data/pronunciation_by_native_language.json`：1,147 位学习者在 Lin学姐 开口读了 9,746 句英语（2026-12-01 更新），按母语统计他们真正读错的音。`pct` = 这种母语里至少读错过一次这个音的人 ÷ 读过含这个音的词的人（`n` / `of`），`ex` 是语音识别听到的例子（如 `["three", "tree"]`）。
+
+| 母语 | 人数 | 最常读错 |
+|---|---|---|
+| 中文 | 313 | th 9% · 词尾 s 5% · 词尾辅音 2% |
+| 阿拉伯语 | 102 | th 26% · 词尾 s 22% · 长短元音 9% |
+| 西班牙语 | 84 | th 36% · 词尾 s 18% · 词尾辅音 15% |
+| 越南语 | 63 | 词尾 s 29% · th 27% · 词尾辅音 8% |
+| 法语 | 39 | 词尾 s 32% · th 29% · 长短元音 10% |
+| 俄语 | 30 | th 27% · 词尾 s 19% · 词尾辅音 10% |
+| 葡萄牙语 | 27 | th 16% · 长短元音 11% |
+| 日语 | 22 | th 28% · 词尾 s 21% · l / r 15% |
+| 德语 | 19 | th 22% |
+| 印尼语 | 16 | th 38% |
+
+一种母语至少 10 人才列出，一个音至少 3 人读错才列出，例子至少 3 个不同的人读错过。语音识别对 p / b、元音音质这类混淆听出来的比实际少，数字是下限；不到 30 人的语言只当方向看。不保存录音，不含任何个人层面的数据。方法和图表：[linsays.com/zh/research/pronunciation-mistakes-by-native-language](https://linsays.com/zh/research/pronunciation-mistakes-by-native-language?utm_source=github&utm_medium=dataset)。每月更新。
+
 ## 内容怎么来的
 
 对话、翻译和短语讲解由 AI 辅助编写，并做了结构和一致性的自动检查；网站上每天有学习者在用，看到翻译不对可以一键反馈。**没有逐条人工审校**。发现错误或不自然的地方，请[提 Issue](../../issues/new?template=correction.md) 并写上场景 id，下一版修正。故事里的音标和词典义项来自 [ECDICT](https://github.com/skywind3000/ECDICT)（MIT）。
