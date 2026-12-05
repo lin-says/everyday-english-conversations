@@ -2,7 +2,7 @@
 
 **1,482 short real-life English conversations, 11,849 lines, each translated into 7 languages. Three levels, six topics, with 5,928 key phrases explained. Free to use under CC BY 4.0.**
 
-[简体中文](README_zh.md) · [Practise any scene out loud on linsays.com ↗](https://linsays.com/?utm_source=github&utm_medium=dataset)
+[简体中文](README_zh.md) · [Hugging Face](https://huggingface.co/datasets/lin-says/everyday-english-conversations) · [Practise any scene out loud on linsays.com ↗](https://linsays.com/?utm_source=github&utm_medium=dataset)
 
 Ordering coffee, checking in at the airport, small talk with a neighbour, a bad connection in a video interview: the moments English learners actually meet. Every conversation was written for [Lin Says](https://linsays.com/?utm_source=github&utm_medium=dataset), where each one is an animated scene you can watch, shadow line by line and have your pronunciation checked word by word. This repository is the text, as open data.
 

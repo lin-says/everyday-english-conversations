@@ -2,7 +2,7 @@
 
 **1,482 段真实生活场景的英语对话，11,849 句，每句都有 7 种语言对照；分三个难度、六个话题，附 5,928 个重点短语讲解。另有四六级、考研情景带背故事 138 篇（5,791 词）。CC BY 4.0，可免费使用。**
 
-[English](README.md) · [在 Lin学姐（linsays.com）开口练每一段 ↗](https://linsays.com/zh/?utm_source=github&utm_medium=dataset)
+[English](README.md) · [Hugging Face](https://huggingface.co/datasets/lin-says/everyday-english-conversations) · [在 Lin学姐（linsays.com）开口练每一段 ↗](https://linsays.com/zh/?utm_source=github&utm_medium=dataset)
 
 点咖啡、机场值机、和邻居寒暄、视频面试网卡……都是学英语的人真会碰上的场景。每段对话都是为 [Lin学姐](https://linsays.com/zh/?utm_source=github&utm_medium=dataset) 写的：在网站上，每一段是一个动画场景，可以看、逐句跟读，Lin 会逐词告诉你哪里发音要改。这个仓库放的是其中的文字，作为开放数据。
 
